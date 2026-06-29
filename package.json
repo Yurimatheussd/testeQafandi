@@ -1,0 +1,17 @@
+{
+  "name": "testeqafandi",
+  "version": "1.0.0",
+  "description": "testeQafandi - Automação de testes da tela de cadastro de veículos (provaqa.fandi.com.br)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.0.1"
+  }
+}
